@@ -1,200 +1,200 @@
 {
-  "asOf": "2026-12-02",
+  "asOf": "2026-12-03",
   "stocks": {
     "VOLV-B": {
-      "price": 340,
-      "momentum12m": 0.2031,
-      "volatility12m": 0.2209
+      "price": 343.5,
+      "momentum12m": 0.2285,
+      "volatility12m": 0.2403
     },
     "ERIC-B": {
-      "price": 106.15,
-      "momentum12m": 0.1632,
-      "volatility12m": 0.281
+      "price": 107.85,
+      "momentum12m": 0.1922,
+      "volatility12m": 0.3433
     },
     "ATCO-A": {
-      "price": 194.65,
-      "momentum12m": 0.2075,
-      "volatility12m": 0.3246
+      "price": 199,
+      "momentum12m": 0.2212,
+      "volatility12m": 0.2995
     },
     "HEXA-B": {
-      "price": 108.4,
-      "momentum12m": 0.0018,
-      "volatility12m": 0.3054
+      "price": 111.3,
+      "momentum12m": 0.0287,
+      "volatility12m": 0.3149
     },
     "SEB-A": {
-      "price": 211.5,
-      "momentum12m": 0.114,
-      "volatility12m": 0.1943
+      "price": 211,
+      "momentum12m": 0.1194,
+      "volatility12m": 0.2055
     },
     "SHB-A": {
-      "price": 159.75,
-      "momentum12m": 0.2052,
-      "volatility12m": 0.1789
+      "price": 159.4,
+      "momentum12m": 0.2039,
+      "volatility12m": 0.2336
     },
     "SWED-A": {
-      "price": 410,
-      "momentum12m": 0.3355,
-      "volatility12m": 0.2012
+      "price": 410.4,
+      "momentum12m": 0.354,
+      "volatility12m": 0.203
     },
     "NDA-SE": {
-      "price": 183.65,
-      "momentum12m": 0.0809,
-      "volatility12m": 0.2036
+      "price": 181.75,
+      "momentum12m": 0.0726,
+      "volatility12m": 0.2034
     },
     "INVE-B": {
-      "price": 417.05,
-      "momentum12m": 0.3039,
-      "volatility12m": 0.1471
+      "price": 418.35,
+      "momentum12m": 0.3139,
+      "volatility12m": 0.1568
     },
     "AZN": {
-      "price": 1916.5,
-      "momentum12m": 0.1172,
-      "volatility12m": 0.2854
+      "price": 1930.5,
+      "momentum12m": 0.1299,
+      "volatility12m": 0.2669
     },
     "HM-B": {
-      "price": 184.1,
-      "momentum12m": 0.0328,
-      "volatility12m": 0.1929
+      "price": 183.7,
+      "momentum12m": 0.0237,
+      "volatility12m": 0.214
     },
     "SAND": {
-      "price": 343,
-      "momentum12m": 0.1893,
-      "volatility12m": 0.3382
+      "price": 345.7,
+      "momentum12m": 0.19,
+      "volatility12m": 0.33
     },
     "ABB": {
-      "price": 859,
-      "momentum12m": 0.2707,
-      "volatility12m": 0.2959
+      "price": 872,
+      "momentum12m": 0.3058,
+      "volatility12m": 0.3189
     },
     "ASSA-B": {
-      "price": 400,
-      "momentum12m": 0.1315,
-      "volatility12m": 0.2133
+      "price": 406.4,
+      "momentum12m": 0.1448,
+      "volatility12m": 0.2232
     },
     "ALFA": {
-      "price": 558.4,
-      "momentum12m": 0.2554,
-      "volatility12m": 0.2033
+      "price": 562,
+      "momentum12m": 0.2508,
+      "volatility12m": 0.2059
     },
     "SKF-B": {
-      "price": 261.3,
-      "momentum12m": 0.057,
-      "volatility12m": 0.2338
+      "price": 265.6,
+      "momentum12m": 0.0753,
+      "volatility12m": 0.262
     },
     "EPI-A": {
-      "price": 240.4,
-      "momentum12m": 0.1978,
-      "volatility12m": 0.3291
+      "price": 243.6,
+      "momentum12m": 0.2,
+      "volatility12m": 0.3279
     },
     "TELIA": {
-      "price": 51.46,
-      "momentum12m": 0.3531,
-      "volatility12m": 0.1977
+      "price": 50.42,
+      "momentum12m": 0.3293,
+      "volatility12m": 0.1882
     },
     "TEL2-B": {
-      "price": 163.3,
-      "momentum12m": 0.0901,
-      "volatility12m": 0.196
+      "price": 159.75,
+      "momentum12m": 0.0718,
+      "volatility12m": 0.1918
     },
     "ESSITY-B": {
-      "price": 290,
-      "momentum12m": 0.1086,
-      "volatility12m": 0.1816
+      "price": 290.7,
+      "momentum12m": 0.1224,
+      "volatility12m": 0.2084
     },
     "EVO": {
-      "price": 871.8,
-      "momentum12m": 0.3596,
-      "volatility12m": 0.2847
+      "price": 856,
+      "momentum12m": 0.3514,
+      "volatility12m": 0.2736
     },
     "BETS-B": {
-      "price": 96.5,
-      "momentum12m": -0.3413,
-      "volatility12m": 0.4003
+      "price": 95.05,
+      "momentum12m": -0.3467,
+      "volatility12m": 0.3557
     },
     "SAAB-B": {
-      "price": 656.9,
-      "momentum12m": 0.3978,
-      "volatility12m": 0.4399
+      "price": 676.4,
+      "momentum12m": 0.4428,
+      "volatility12m": 0.4736
     },
     "IPCO": {
-      "price": 269.8,
-      "momentum12m": 0.4865,
-      "volatility12m": 0.3985
+      "price": 268.8,
+      "momentum12m": 0.4118,
+      "volatility12m": 0.4015
     },
     "BOL": {
-      "price": 505,
-      "momentum12m": 0.1123,
-      "volatility12m": 0.5015
+      "price": 503,
+      "momentum12m": 0.0869,
+      "volatility12m": 0.4831
     },
     "SSAB-A": {
-      "price": 93.94,
-      "momentum12m": 0.3901,
-      "volatility12m": 0.3216
+      "price": 93.38,
+      "momentum12m": 0.3656,
+      "volatility12m": 0.3566
     },
     "SECU-B": {
-      "price": 166.4,
-      "momentum12m": 0.1327,
-      "volatility12m": 0.2157
+      "price": 166.5,
+      "momentum12m": 0.1467,
+      "volatility12m": 0.2441
     },
     "ELUX-B": {
-      "price": 29.6,
-      "momentum12m": -0.506,
-      "volatility12m": 0.9312
+      "price": 29.7,
+      "momentum12m": -0.4985,
+      "volatility12m": 0.8866
     },
     "GETI-B": {
-      "price": 283,
-      "momentum12m": 0.3362,
-      "volatility12m": 0.2431
+      "price": 281.5,
+      "momentum12m": 0.3398,
+      "volatility12m": 0.224
     },
     "EKTA-B": {
-      "price": 63.15,
-      "momentum12m": 0.1348,
-      "volatility12m": 0.2982
+      "price": 61.1,
+      "momentum12m": 0.094,
+      "volatility12m": 0.3065
     },
     "HUSQ-B": {
-      "price": 32.01,
-      "momentum12m": -0.2857,
-      "volatility12m": 0.2886
+      "price": 32.55,
+      "momentum12m": -0.2713,
+      "volatility12m": 0.2925
     },
     "TREL-B": {
-      "price": 479.6,
-      "momentum12m": 0.2241,
-      "volatility12m": 0.1861
+      "price": 484,
+      "momentum12m": 0.2337,
+      "volatility12m": 0.2106
     },
     "AXFO": {
-      "price": 276.5,
-      "momentum12m": 0.0184,
-      "volatility12m": 0.2769
+      "price": 275.4,
+      "momentum12m": 0.0181,
+      "volatility12m": 0.3059
     },
     "SKA-B": {
-      "price": 315.9,
-      "momentum12m": 0.3212,
-      "volatility12m": 0.225
+      "price": 319.5,
+      "momentum12m": 0.3313,
+      "volatility12m": 0.2318
     },
     "AZA": {
-      "price": 388.7,
-      "momentum12m": 0.0833,
-      "volatility12m": 0.2689
+      "price": 382.2,
+      "momentum12m": 0.1202,
+      "volatility12m": 0.2457
     },
     "NIBE-B": {
-      "price": 44.54,
-      "momentum12m": 0.2903,
-      "volatility12m": 0.3593
+      "price": 44.6,
+      "momentum12m": 0.2805,
+      "volatility12m": 0.3255
     },
     "LIFCO-B": {
-      "price": 286.2,
-      "momentum12m": -0.1636,
-      "volatility12m": 0.2743
+      "price": 288.8,
+      "momentum12m": -0.1614,
+      "volatility12m": 0.2902
     },
     "INDT": {
-      "price": 271.4,
-      "momentum12m": 0.1739,
-      "volatility12m": 0.3603
+      "price": 272.6,
+      "momentum12m": 0.177,
+      "volatility12m": 0.4026
     },
     "AFRY": {
       "price": 131.2,
-      "momentum12m": -0.1453,
-      "volatility12m": 0.3387
+      "momentum12m": -0.1206,
+      "volatility12m": 0.2736
     }
   }
 }
